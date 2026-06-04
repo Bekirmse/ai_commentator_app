@@ -1,0 +1,9 @@
+flask>=3.0.0
+flask-cors>=4.0.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+ultralytics>=8.0.0
+boxmot>=10.0.0
+google-genai>=1.0.0
+elevenlabs>=1.0.0
